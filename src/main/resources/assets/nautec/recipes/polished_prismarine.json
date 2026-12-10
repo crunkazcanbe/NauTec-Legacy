@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "DD",
+  "DD"
+ ],
+ "key": {
+  "D": {
+   "item": "minecraft:prismarine",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "nautec:polished_prismarine",
+  "count": 4
+ }
+}

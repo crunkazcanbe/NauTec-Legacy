@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "nautec:broken_whisk"
+  },
+  {
+   "item": "nautec:cast_iron_nugget"
+  },
+  {
+   "item": "nautec:cast_iron_nugget"
+  },
+  {
+   "item": "nautec:cast_iron_nugget"
+  },
+  {
+   "item": "nautec:cast_iron_nugget"
+  }
+ ],
+ "result": {
+  "item": "nautec:whisk"
+ }
+}

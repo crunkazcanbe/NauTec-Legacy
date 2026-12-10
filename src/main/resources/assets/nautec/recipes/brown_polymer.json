@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "type": "nautec:alt",
+   "any": [
+    "updateaquaticbackport:dried_kelp",
+    "oe:dried_kelp",
+    "subaquatic:dried_kelp"
+   ],
+   "fallback": [
+    "minecraft:reeds"
+   ]
+  },
+  {
+   "item": "minecraft:dye",
+   "data": 3
+  }
+ ],
+ "result": {
+  "item": "nautec:brown_polymer",
+  "count": 2
+ }
+}

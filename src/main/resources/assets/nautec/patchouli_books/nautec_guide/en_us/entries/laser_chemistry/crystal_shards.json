@@ -1,0 +1,23 @@
+{
+ "name": "Prismarine Crystal Shards",
+ "icon": "nautec:prismarine_crystal_shard",
+ "category": "nautec:laser_chemistry",
+ "sortnum": 5,
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "nautec:prismarine_crystal_shard",
+   "text": "Prismarine Crystal Shards are a pristine$(br)material required for some of the most$(br)advanced machinery.",
+   "title": "Prismarine Crystal Shard"
+  },
+  {
+   "type": "text",
+   "text": "In order to obtain them you have to$(br)use the Aquarine Steel Pickaxe with$(br)its ability enabled and mine a Prismarine crystal.$(br2)Make sure that it has more than 100 power as that is$(br)the amount it needs to preserve the drops."
+  },
+  {
+   "type": "spotlight",
+   "item": "nautec:prismarine_crystal_shard",
+   "title": "Crystal & Shard"
+  }
+ ]
+}

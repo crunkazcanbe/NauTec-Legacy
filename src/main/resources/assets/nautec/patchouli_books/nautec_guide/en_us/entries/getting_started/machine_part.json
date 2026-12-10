@@ -1,0 +1,17 @@
+{
+ "name": "Ancient Machine Parts",
+ "icon": "nautec:ancient_valve",
+ "category": "nautec:getting_started",
+ "sortnum": 8,
+ "pages": [
+  {
+   "type": "text",
+   "text": "On your journey trough the ocean$(br)you will find lots of seemingly$(br)dirty or damaged items that are$(br)in fact required for most machinery$(br)and even tools.$(br2)Note however, that most of these items$(br)need to be cleaned or repaired before$(br)being used."
+  },
+  {
+   "type": "spotlight",
+   "item": "nautec:burnt_coil",
+   "title": "book.nautec.nautec_guide.getting_started.machine_part.machine_part_examples.title"
+  }
+ ]
+}

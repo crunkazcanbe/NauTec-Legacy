@@ -1,0 +1,17 @@
+{
+ "name": "Laser Manipulation",
+ "icon": "nautec:laser_junction",
+ "category": "nautec:laser_chemistry",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "crafting",
+   "recipe": "nautec:laser_junction",
+   "text": "The Laser Junction is a block that allows you to split a laser beam into multiple directions$(br)or bundle multiple Beams into a single one."
+  },
+  {
+   "type": "text",
+   "text": "Right-click or Shift-right-click to toggle input output on the blocks side.$(br)While this block is quite expensive, it is also a useful and very powerful block to have."
+  }
+ ]
+}

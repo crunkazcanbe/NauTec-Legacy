@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PAP",
+  "DCD"
+ ],
+ "key": {
+  "A": {
+   "item": "nautec:aquarine_steel_ingot"
+  },
+  "C": {
+   "item": "nautec:laser_channeling_coil"
+  },
+  "D": {
+   "item": "minecraft:prismarine",
+   "data": 2
+  },
+  "P": {
+   "item": "nautec:polished_prismarine"
+  }
+ },
+ "result": {
+  "item": "nautec:charger"
+ }
+}

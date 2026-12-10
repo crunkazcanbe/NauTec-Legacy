@@ -1,0 +1,32 @@
+{
+ "name": "Mob Augments",
+ "icon": "nautec:dolphin_fin",
+ "category": "nautec:laser_augmentation",
+ "sortnum": 3,
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "nautec:guardian_eye",
+   "text": "The Guardian Eye gives you the ability to shoot a laser at the entity you are looking at, within a 15 block radius.$(br)Note however, that in order to do this you need to hold down a keybind.$(br2)The item can be obtained as a rare drop from Guardians.",
+   "title": "Guardian Eye"
+  },
+  {
+   "type": "spotlight",
+   "item": "nautec:dolphin_fin",
+   "text": "The Dolphin Fin affects you with the Dolphins Grace effect while swimming.$(br2)This allows you to explore the water more efficiently.$(br2)This item can be obtained as a rare drop from Dolphins.",
+   "title": "Dolphin Fin"
+  },
+  {
+   "type": "spotlight",
+   "item": "nautec:drowned_lungs",
+   "text": "The Drowned Lungs is one of the most powerful augments.$(br2)They allow you to breathe both underwater and on the surface$(br2)This item can be obtained as a rare drop from Drowned.",
+   "title": "Drowned Lungs"
+  },
+  {
+   "type": "spotlight",
+   "item": "nautec:eldritch_heart",
+   "text": "The Eldritch Heart will increase your Regeneration under water.$(br2)While this might not sound too overwhelming on its own, it is$(br)worth noting, that the eldritch heart is also required for the$(br)Augmentation Station.$(br2)This item can be obtained from Elder Guardians.",
+   "title": "Eldritch_heart"
+  }
+ ]
+}

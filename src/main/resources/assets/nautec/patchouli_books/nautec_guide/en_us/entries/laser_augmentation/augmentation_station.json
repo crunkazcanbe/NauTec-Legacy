@@ -1,0 +1,17 @@
+{
+ "name": "Augmentation Station",
+ "icon": "nautec:augmentation_station",
+ "category": "nautec:laser_augmentation",
+ "sortnum": 4,
+ "pages": [
+  {
+   "type": "text",
+   "text": "The Augmentation Station is the multiblock required$(br)for applying augments to the player.$(br2)When looking at an augmentation recipe (in JEI) you$(br)might realise that it takes in up to 4 ingredients.$(br)These ingredients need to be supplied by putting them$(br)into the 4 augmentation station extensions. Note that$(br)for each ingredient you also need to add a robot arm."
+  },
+  {
+   "type": "text",
+   "title": "Multiblock",
+   "text": "Right-click the Augmentation Station block with$(br)an Aquarine Steel Wrench to form it.$(br2)Make sure, the augmentation station extension with$(br)a robot arm is supplied with at least 15 power.$(br2)Build it as shown in the overview, then right click the controller with an $(l)Aquarine Steel Wrench$() to form it."
+  }
+ ]
+}

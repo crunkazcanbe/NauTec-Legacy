@@ -1,0 +1,20 @@
+{
+ "name": "Item Transformation",
+ "icon": "nautec:aquarine_steel_ingot",
+ "category": "nautec:getting_started",
+ "sortnum": 4,
+ "pages": [
+  {
+   "type": "text",
+   "text": "Item transformation works by shooting lasers at items to transform them into other items.$(br2)Some recipes may require a certain level of purity so be sure to check before crafting."
+  },
+  {
+   "type": "image",
+   "images": [
+    "nautec:textures/gui/book/transformation_recipes.png"
+   ],
+   "border": true,
+   "title": "Recipe Exemples"
+  }
+ ]
+}

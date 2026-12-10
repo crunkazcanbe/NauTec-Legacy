@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "C C",
+  "I I"
+ ],
+ "key": {
+  "C": {
+   "item": "nautec:prismarine_crystal_shard"
+  },
+  "I": {
+   "item": "nautec:aquarine_steel_ingot"
+  }
+ },
+ "result": {
+  "item": "nautec:aquarine_steel_boots"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "name": "Bacterial Analyzer",
+ "icon": "nautec:bacterial_analyzer",
+ "category": "nautec:aquatic_biology",
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "nautec:bacterial_analyzer",
+   "text": "The Bacterial Analyzer is a machine that requires AP$(br)to analyze Bacteria Colonies. Analyzing colonies allows$(br)you to obtain information about them like their size$(br)and stats. Analysis works by supplying the analyzer with$(br)a Petri Dish containing unanalyzed Bacteria. The machine$(br)will then output the petridish now containing analyzed Bacteria.",
+   "title": "Bacterial Analyzer"
+  },
+  {
+   "type": "crafting",
+   "recipe": "nautec:bacterial_analyzer"
+  }
+ ]
+}

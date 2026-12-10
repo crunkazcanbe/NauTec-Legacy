@@ -1,0 +1,11 @@
+{
+ "name": "Nautec's Guide",
+ "landing_text": "Welcome to $(l)NauTec Legacy$(), a 1.12.2 port of NauTec by Porting Dead Mods.$(br2)Dive into the oceans, harvest prismarine, power machines with lasers and augment your body.",
+ "version": 1,
+ "dont_generate_book": true,
+ "custom_book_item": "nautec:nautec_guide",
+ "show_progress": false,
+ "creative_tab": "nautec",
+ "book_texture": "patchouli:textures/gui/book_cyan.png",
+ "model": "patchouli:book_cyan"
+}

@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "DRD",
+  "PSP",
+  "PRP"
+ ],
+ "key": {
+  "D": {
+   "item": "minecraft:prismarine",
+   "data": 2
+  },
+  "P": {
+   "item": "nautec:polished_prismarine"
+  },
+  "R": {
+   "item": "nautec:prismarine_laser_relay"
+  },
+  "S": {
+   "item": "nautec:prismarine_crystal_shard"
+  }
+ },
+ "result": {
+  "item": "nautec:long_distance_laser"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "name": "Bacteria Introduction",
+ "icon": "nautec:prismarine_lens",
+ "category": "nautec:aquatic_biology",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "text",
+   "text": "Bacteria is a way of generating$(br)an infinite amount of resources.$(br)The system works similar to Forestry's$(br)bees. Bacteria is most commonly handled$(br)using the Petri Dish, in which one can$(br)store a single Bacteria Colony."
+  },
+  {
+   "type": "text",
+   "text": "Bacteria Colonies have properties like$(br)the size that impacts the Bacteria's$(br)production speed and mutation capabilities.$(br)Bacteria also has a variety of stats which$(br)will be explained in greater detail later on."
+  }
+ ]
+}

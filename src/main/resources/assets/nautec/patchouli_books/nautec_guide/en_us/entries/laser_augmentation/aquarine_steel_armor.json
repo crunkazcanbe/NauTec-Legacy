@@ -1,0 +1,12 @@
+{
+ "name": "Aquarine Steel Armor",
+ "icon": "nautec:aquarine_steel_chestplate",
+ "category": "nautec:laser_augmentation",
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "text",
+   "text": "Now that you have unlocked crystal shards,$(br)you are able to use them to create armor.$(br2)While the armor might look weak at first,$(br)it gains actual attributes when supplied with$(br)power."
+  }
+ ]
+}

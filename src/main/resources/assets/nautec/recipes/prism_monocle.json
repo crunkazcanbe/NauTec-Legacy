@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "AAA",
+  "AP "
+ ],
+ "key": {
+  "A": {
+   "item": "nautec:aquarine_steel_ingot"
+  },
+  "P": {
+   "item": "minecraft:prismarine_crystals"
+  }
+ },
+ "result": {
+  "item": "nautec:prism_monocle"
+ }
+}

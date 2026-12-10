@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ASA",
+  "APA",
+  "ACA"
+ ],
+ "key": {
+  "A": {
+   "item": "nautec:aquarine_steel_ingot"
+  },
+  "C": {
+   "item": "nautec:laser_channeling_coil"
+  },
+  "P": {
+   "item": "nautec:polished_prismarine"
+  },
+  "S": {
+   "item": "nautec:prismarine_crystal_shard"
+  }
+ },
+ "result": {
+  "item": "nautec:augmentation_station_extension",
+  "count": 2
+ }
+}

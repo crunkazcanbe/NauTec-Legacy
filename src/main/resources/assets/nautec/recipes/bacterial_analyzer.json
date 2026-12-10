@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PLP",
+  "A A",
+  "A A"
+ ],
+ "key": {
+  "A": {
+   "item": "nautec:aquarine_steel_ingot"
+  },
+  "L": {
+   "item": "nautec:prismarine_lens"
+  },
+  "P": {
+   "item": "nautec:polished_prismarine"
+  }
+ },
+ "result": {
+  "item": "nautec:bacterial_analyzer"
+ }
+}

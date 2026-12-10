@@ -1,0 +1,10 @@
+{
+ "type": "nautec:bacteria_mutation",
+ "catalyst": {
+  "item": "minecraft:dye",
+  "data": 3
+ },
+ "chance": 10.0,
+ "input_bacteria": "nautec:junglophiles",
+ "result_bacteria": "nautec:cocoaphiles"
+}

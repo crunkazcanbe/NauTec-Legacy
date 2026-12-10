@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "CCC",
+  "CGC"
+ ],
+ "key": {
+  "C": {
+   "type": "nautec:alt",
+   "any": [
+    "ore:ingotCopper"
+   ],
+   "fallback": [
+    "nautec:cast_iron_ingot"
+   ]
+  },
+  "G": {
+   "item": "minecraft:glass_pane"
+  }
+ },
+ "result": {
+  "item": "nautec:diving_helmet"
+ }
+}

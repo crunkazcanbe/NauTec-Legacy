@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " A ",
+  " A ",
+  " C "
+ ],
+ "key": {
+  "A": {
+   "item": "nautec:aquarine_steel_ingot"
+  },
+  "C": {
+   "item": "nautec:laser_channeling_coil"
+  }
+ },
+ "result": {
+  "item": "nautec:aquarine_steel_sword"
+ }
+}

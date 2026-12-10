@@ -1,0 +1,17 @@
+{
+ "name": "Diving Suit and Oxygen",
+ "icon": "nautec:diving_helmet",
+ "category": "nautec:getting_started",
+ "sortnum": 6,
+ "pages": [
+  {
+   "type": "text",
+   "text": "The Diving Suit is a special suit that allows you to explore the depths of the ocean.$(br2)Crafted from a special Polymer material, the Diving Suit is must-have for any underwater explorer.$(br2)The Helmet will clear your vision underwater while the chestplate will provide you with 10min of oxygen."
+  },
+  {
+   "type": "crafting",
+   "recipe": "nautec:brown_polymer",
+   "recipe2": "nautec:diving_chestplate_oxygen"
+  }
+ ]
+}

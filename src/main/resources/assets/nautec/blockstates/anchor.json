@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "nautec:anchor_particle"
+  },
+  "facing=south": {
+   "model": "nautec:anchor_particle"
+  },
+  "facing=west": {
+   "model": "nautec:anchor_particle"
+  },
+  "facing=east": {
+   "model": "nautec:anchor_particle"
+  }
+ }
+}

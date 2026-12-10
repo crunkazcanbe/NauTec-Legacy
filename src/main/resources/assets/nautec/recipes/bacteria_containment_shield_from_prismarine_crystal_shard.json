@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "APA",
+  "PCP",
+  "APA"
+ ],
+ "key": {
+  "A": {
+   "item": "nautec:aquarine_steel_ingot"
+  },
+  "C": {
+   "item": "nautec:prismarine_crystal_shard"
+  },
+  "P": {
+   "item": "nautec:polished_prismarine"
+  }
+ },
+ "result": {
+  "item": "nautec:bacterial_containment_shield",
+  "count": 4
+ }
+}

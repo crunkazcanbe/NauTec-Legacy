@@ -1,0 +1,17 @@
+{
+ "name": "Deep Sea Drain",
+ "icon": "nautec:deep_sea_drain",
+ "category": "nautec:laser_chemistry",
+ "sortnum": 6,
+ "pages": [
+  {
+   "type": "text",
+   "text": "The Deep Sea Drain is a mutliblock dedicated$(br)to draining huge amounts of salt water.$(br2)In order to do so, it must be constructed in an$(br)ocean biome. After forming the multiblock, shift-right-click$(br)on the center valve block to open it.$(br)Also make sure to right-click one of the middle wall blocks$(br)with a wrench to open a laser port and supply it with power.$(br2)To extract the salt water, one can either hook up a pipe$(br)to the bottom side of the center block or interact with a bucket."
+  },
+  {
+   "type": "text",
+   "title": "Multiblock",
+   "text": "To form the deep sea drain, you$(br)needs to right-click the center block with$(br)an Aquarine Steel Wrench.$(br2)Be Careful: The drain will suck in any entity! Even items$(br2)Build it as shown in the overview, then right click the controller with an $(l)Aquarine Steel Wrench$() to form it."
+  }
+ ]
+}

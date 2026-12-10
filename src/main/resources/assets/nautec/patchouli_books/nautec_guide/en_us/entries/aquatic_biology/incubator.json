@@ -1,0 +1,19 @@
+{
+ "name": "Incubator",
+ "icon": "nautec:incubator",
+ "category": "nautec:aquatic_biology",
+ "sortnum": 5,
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "nautec:mutator",
+   "text": "The Incubator is a machine that requires AP$(br)to incubate Bacteria Colonies. Incubation allows$(br)a colony to grow and increase its size.$(br)Incubation works by supplying the Incubator with$(br)a nutrient item and the bacteria that should$(br)be incubated. Like in real life mutation works$(br)by doubling the colony's size. Doubling the size$(br)has a chance to consume the nutrient.$(br)The amount of time it takes till the doubling takes$(br)place depends on the colony's growth rate as well$(br)as the colony's size. A large colony with a low growth$(br)rate takes longer to be incubated than a small one with$(br)a high growth rate.$(br)Look at JEI for all recipes",
+   "title": "Incubator"
+  },
+  {
+   "type": "crafting",
+   "recipe": "nautec:incubator",
+   "text": "The amount of time it takes till the doubling takes$(br)place depends on the colony's growth rate as well$(br)as the colony's size. A large colony with a low growth$(br)rate takes longer to be incubated than a small one with$(br)a high growth rate.$(br)Look at JEI for all recipes"
+  }
+ ]
+}

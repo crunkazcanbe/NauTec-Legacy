@@ -1,0 +1,10 @@
+{
+ "type": "nautec:item_etching",
+ "duration": 160,
+ "ingredient": {
+  "item": "nautec:rusty_gear"
+ },
+ "result": {
+  "item": "nautec:gear"
+ }
+}

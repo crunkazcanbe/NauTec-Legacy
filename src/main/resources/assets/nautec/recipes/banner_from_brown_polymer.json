@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "BBB",
+  "BBB",
+  " S "
+ ],
+ "key": {
+  "B": {
+   "item": "nautec:brown_polymer"
+  },
+  "S": {
+   "type": "forge:ore_dict",
+   "ore": "stickWood"
+  }
+ },
+ "result": {
+  "item": "minecraft:banner",
+  "data": 3,
+  "count": 2
+ }
+}

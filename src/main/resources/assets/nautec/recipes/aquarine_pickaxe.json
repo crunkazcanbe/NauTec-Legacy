@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "AGA",
+  " C ",
+  " R "
+ ],
+ "key": {
+  "A": {
+   "item": "nautec:aquarine_steel_ingot"
+  },
+  "C": {
+   "item": "nautec:laser_channeling_coil"
+  },
+  "G": {
+   "item": "nautec:gear"
+  },
+  "R": {
+   "item": "nautec:cast_iron_rod"
+  }
+ },
+ "result": {
+  "item": "nautec:aquarine_steel_pickaxe"
+ }
+}

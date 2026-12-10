@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "DAD",
+  "RGR",
+  "DAD"
+ ],
+ "key": {
+  "A": {
+   "item": "nautec:aquarine_steel_ingot"
+  },
+  "D": {
+   "item": "nautec:dark_prismarine_pillar"
+  },
+  "G": {
+   "item": "nautec:gear"
+  },
+  "R": {
+   "item": "nautec:cast_iron_rod"
+  }
+ },
+ "result": {
+  "item": "nautec:fishing_station"
+ }
+}

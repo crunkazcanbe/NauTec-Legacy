@@ -1,0 +1,24 @@
+{
+ "name": "Introduction to Chemistry",
+ "icon": "nautec:eas_bucket",
+ "category": "nautec:laser_chemistry",
+ "sortnum": 3,
+ "pages": [
+  {
+   "type": "text",
+   "text": "Chemistry is a powerful concept that while mysterious is$(br)also quite interesting. An observation i have made is that chemistry$(br)is heavily focused around the ocean and mainly uses plants$(br)or magical crystals as ingredients for substances.$(br2)Even though all of this might sound foreign, you have already$(br)come across a chemical substance, Etching Acid.$(br)While not typical in its structure, it is still considered a chemical fluid$(br)due to its transforming abilities."
+  },
+  {
+   "type": "spotlight",
+   "item": "nautec:eas_bucket",
+   "text": "Electrolyte Algae Serum (EAS) is one of the first chemicals$(br)you will come across. It is known for$(br)its transforming abilities that can empower$(br)items and entities.",
+   "title": "Electrolyte Algae Serum"
+  },
+  {
+   "type": "spotlight",
+   "item": "nautec:saltwater_bucket",
+   "text": "You might have already discovered that it uses another liquid: Salt Water$(br2)Salt water can be obtained by filling a bucket of water in an ocean biome which$(br)will turn it into salt water. In the future there are even more powerful ways$(br)to gather it, so stay tuned!",
+   "title": "Salt Water"
+  }
+ ]
+}

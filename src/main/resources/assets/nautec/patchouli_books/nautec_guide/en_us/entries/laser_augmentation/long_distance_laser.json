@@ -1,0 +1,16 @@
+{
+ "name": "Long Distance Laser",
+ "icon": "nautec:long_distance_laser",
+ "category": "nautec:laser_augmentation",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "text",
+   "text": "The Long Distance Laser allows you to shoot$(br)laser up to 64 blocks rather than the typical$(br)16 blocks. Use this block wisely, as it might$(br)cause more lag than regular laser devices."
+  },
+  {
+   "type": "crafting",
+   "recipe": "nautec:long_distance_laser"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "name": "Laser Power",
+ "icon": "nautec:aquatic_catalyst",
+ "category": "nautec:getting_started",
+ "sortnum": 3,
+ "pages": [
+  {
+   "type": "text",
+   "text": "Lasers are a mysterious technology. Nobody really knows$(br)exactly how to create them. However using some prismarine,$(br)both dark and light, one is able to create an Aquatic Catalyst.$(br2)While this block itself does not possesses the ability to channel$(br)energy into a laser."
+  },
+  {
+   "type": "crafting",
+   "recipe": "nautec:aquatic_catalyst",
+   "text": "book.nautec.nautec_guide.getting_started.aquatic_catalyst.text"
+  },
+  {
+   "type": "text",
+   "text": "book.nautec.nautec_guide.getting_started.purity.text",
+   "title": "book.nautec.nautec_guide.getting_started.purity.title"
+  }
+ ]
+}

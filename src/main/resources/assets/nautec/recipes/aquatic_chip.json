@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "nautec:damaged_aquatic_chip"
+  },
+  {
+   "item": "minecraft:prismarine_shard"
+  },
+  {
+   "item": "minecraft:prismarine_shard"
+  },
+  {
+   "item": "minecraft:prismarine_shard"
+  }
+ ],
+ "result": {
+  "item": "nautec:aquatic_chip"
+ }
+}

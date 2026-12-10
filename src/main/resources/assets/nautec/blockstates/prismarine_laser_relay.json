@@ -1,0 +1,30 @@
+{
+ "variants": {
+  "facing=down": {
+   "model": "nautec:prismarine_laser_relay",
+   "x": 180
+  },
+  "facing=up": {
+   "model": "nautec:prismarine_laser_relay"
+  },
+  "facing=north": {
+   "model": "nautec:prismarine_laser_relay",
+   "x": 90
+  },
+  "facing=south": {
+   "model": "nautec:prismarine_laser_relay",
+   "x": 90,
+   "y": 180
+  },
+  "facing=west": {
+   "model": "nautec:prismarine_laser_relay",
+   "x": 90,
+   "y": 270
+  },
+  "facing=east": {
+   "model": "nautec:prismarine_laser_relay",
+   "x": 90,
+   "y": 90
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "nautec:bacteria_mutation",
+ "catalyst": {
+  "type": "nautec:alt",
+  "any": [
+   "updateaquaticbackport:seagrass",
+   "oe:seagrass",
+   "subaquatic:seagrass"
+  ],
+  "fallback": [
+   "minecraft:tallgrass:1"
+  ]
+ },
+ "chance": 25.0,
+ "input_bacteria": "nautec:halobacteria",
+ "result_bacteria": "nautec:algaeformers"
+}

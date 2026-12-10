@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " A ",
+  "AGA",
+  " A "
+ ],
+ "key": {
+  "A": {
+   "item": "nautec:aquarine_steel_ingot"
+  },
+  "G": {
+   "type": "forge:ore_dict",
+   "ore": "paneGlassColorless"
+  }
+ },
+ "result": {
+  "item": "nautec:prismarine_lens"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "nautec:bacteria_mutation",
+ "catalyst": {
+  "type": "nautec:alt",
+  "any": [
+   "futuremc:blue_ice",
+   "updateaquaticbackport:blue_ice",
+   "oe:blue_ice"
+  ],
+  "fallback": [
+   "minecraft:packed_ice"
+  ]
+ },
+ "chance": 5.0,
+ "input_bacteria": "nautec:algaeformers",
+ "result_bacteria": "nautec:cryobionts"
+}

@@ -1,0 +1,34 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:poisonous_potato",
+   "data": 0
+  },
+  {
+   "item": "minecraft:gunpowder"
+  },
+  {
+   "item": "minecraft:dye",
+   "data": 15
+  },
+  {
+   "item": "minecraft:snow",
+   "data": 0
+  },
+  {
+   "item": "minecraft:fish",
+   "data": 3
+  },
+  {
+   "item": "minecraft:bucket"
+  }
+ ],
+ "result": {
+  "item": "forge:bucketfilled",
+  "nbt": {
+   "FluidName": "etching_acid",
+   "Amount": 1000
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "name": "Tools and Utilities",
+ "icon": "nautec:aquarine_steel_wrench",
+ "category": "nautec:getting_started",
+ "sortnum": 7,
+ "pages": [
+  {
+   "type": "text",
+   "text": "The Aquarine Steel Wrench, can be used to rotate blocks and change modes on machinery, it can be crafted using 4 Aquarine Steel Ingots.$(br2)The crowbar is another useful tool that will allow you to open the many crates you will find in the ocean."
+  },
+  {
+   "type": "crafting",
+   "recipe": "nautec:crowbar"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "CCC",
+  "R R",
+  "CCC"
+ ],
+ "key": {
+  "C": {
+   "item": "nautec:cast_iron_ingot"
+  },
+  "R": {
+   "item": "nautec:cast_iron_rod"
+  }
+ },
+ "result": {
+  "item": "nautec:deep_sea_drain_wall",
+  "count": 2
+ }
+}

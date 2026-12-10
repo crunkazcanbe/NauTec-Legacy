@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PCP",
+  "P P",
+  "PCP"
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:prismarine_crystals"
+  },
+  "P": {
+   "item": "nautec:polished_prismarine"
+  }
+ },
+ "result": {
+  "item": "nautec:aquatic_catalyst"
+ }
+}

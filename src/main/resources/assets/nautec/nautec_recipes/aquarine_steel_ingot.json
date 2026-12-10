@@ -1,0 +1,11 @@
+{
+ "type": "nautec:item_transformation",
+ "duration": 100,
+ "ingredient": {
+  "item": "nautec:aquarine_steel_compound"
+ },
+ "purity": 0.0,
+ "result": {
+  "item": "nautec:aquarine_steel_ingot"
+ }
+}

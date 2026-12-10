@@ -1,0 +1,10 @@
+{
+ "type": "nautec:item_etching",
+ "duration": 200,
+ "ingredient": {
+  "item": "nautec:ancient_valve"
+ },
+ "result": {
+  "item": "nautec:valve"
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "type": "nautec:bacteria_mutation",
+ "catalyst": {
+  "item": "minecraft:reeds",
+  "data": 0
+ },
+ "chance": 5.0,
+ "input_bacteria": "nautec:halotrophs",
+ "result_bacteria": "nautec:phototrophs"
+}

@@ -1,0 +1,20 @@
+{
+ "type": "nautec:bacteria_incubation",
+ "bacteria": "nautec:algaeformers",
+ "consume_chance": 0.07,
+ "growth": {
+  "max": 30,
+  "min": 10
+ },
+ "nutrient": {
+  "type": "nautec:alt",
+  "any": [
+   "updateaquaticbackport:kelp",
+   "oe:kelp",
+   "subaquatic:kelp"
+  ],
+  "fallback": [
+   "minecraft:reeds"
+  ]
+ }
+}

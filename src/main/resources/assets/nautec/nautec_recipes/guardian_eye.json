@@ -1,0 +1,12 @@
+{
+ "type": "nautec:augmentation",
+ "augmentItem": "nautec:guardian_eye",
+ "desc": "Shoots lasers at enemies you are looking at",
+ "ingredients": [
+  {
+   "item": "nautec:guardian_eye",
+   "count": 1
+  }
+ ],
+ "resultAugment": "nautec:guardian_eye"
+}

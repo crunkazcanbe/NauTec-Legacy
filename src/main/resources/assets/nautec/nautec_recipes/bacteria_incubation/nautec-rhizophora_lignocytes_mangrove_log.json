@@ -1,0 +1,18 @@
+{
+ "type": "nautec:bacteria_incubation",
+ "bacteria": "nautec:rhizophora_lignocytes",
+ "consume_chance": 0.07,
+ "growth": {
+  "max": 30,
+  "min": 10
+ },
+ "nutrient": {
+  "type": "nautec:alt",
+  "any": [
+   "futuremc:mangrove_log"
+  ],
+  "fallback": [
+   "minecraft:log:3"
+  ]
+ }
+}

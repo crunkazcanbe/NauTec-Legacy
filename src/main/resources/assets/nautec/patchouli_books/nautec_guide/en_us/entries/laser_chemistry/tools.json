@@ -1,0 +1,12 @@
+{
+ "name": "Aquarine Steel Tools",
+ "icon": "nautec:aquarine_steel_axe",
+ "category": "nautec:laser_chemistry",
+ "sortnum": 4,
+ "pages": [
+  {
+   "type": "text",
+   "text": "The Aquarine Steel Tools are quite special. They use Aquatic Power to function and are unbreakable.$(br2)By infusing them in EAS fluid, they can be upgraded to have special abilities.$(br2)Each tool has a unique ability that is explained in the tooltips.$(br2)Shift-right-clicking with the tool in hand will activate the ability."
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "GGG",
+  "GDG",
+  "GGG"
+ ],
+ "key": {
+  "D": {
+   "item": "nautec:diving_chestplate"
+  },
+  "G": {
+   "item": "nautec:air_bottle"
+  }
+ },
+ "result": {
+  "item": "nautec:diving_chestplate",
+  "nbt": {
+   "oxygen": 600
+  }
+ }
+}

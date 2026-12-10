@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "CCC",
+  "CPC",
+  "CCC"
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:prismarine_crystals"
+  },
+  "P": {
+   "item": "minecraft:prismarine_shard"
+  }
+ },
+ "result": {
+  "item": "nautec:decorative_prismarine_crystal"
+ }
+}

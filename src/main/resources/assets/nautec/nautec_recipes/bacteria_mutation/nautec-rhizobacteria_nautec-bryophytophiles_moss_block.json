@@ -1,0 +1,15 @@
+{
+ "type": "nautec:bacteria_mutation",
+ "catalyst": {
+  "type": "nautec:alt",
+  "any": [
+   "futuremc:moss_block"
+  ],
+  "fallback": [
+   "minecraft:mossy_cobblestone"
+  ]
+ },
+ "chance": 5.0,
+ "input_bacteria": "nautec:rhizobacteria",
+ "result_bacteria": "nautec:bryophytophiles"
+}

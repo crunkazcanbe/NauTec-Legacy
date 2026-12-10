@@ -1,0 +1,19 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "nautec:bacterial_analyzer"
+  },
+  "facing=south": {
+   "model": "nautec:bacterial_analyzer",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "nautec:bacterial_analyzer",
+   "y": 270
+  },
+  "facing=east": {
+   "model": "nautec:bacterial_analyzer",
+   "y": 90
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "AAA",
+  "   ",
+  "AAA"
+ ],
+ "key": {
+  "A": {
+   "item": "nautec:polished_prismarine"
+  }
+ },
+ "result": {
+  "item": "nautec:prismarine_laser_relay",
+  "count": 4
+ }
+}

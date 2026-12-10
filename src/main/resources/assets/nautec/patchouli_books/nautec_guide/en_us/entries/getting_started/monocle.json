@@ -1,0 +1,16 @@
+{
+ "name": "Prismarine Monocle",
+ "icon": "nautec:prism_monocle",
+ "category": "nautec:getting_started",
+ "sortnum": 5,
+ "pages": [
+  {
+   "type": "text",
+   "text": "The Prism Monocle is a useful tool that allows you to display informations about the block you are looking at.$(br2)It is particularly useful to know how pure is a laser beam.$(br2)If some informations are missing, we recommend using the Jade mod as it has a more extensive support for Nautec."
+  },
+  {
+   "type": "crafting",
+   "recipe": "nautec:prism_monocle"
+  }
+ ]
+}

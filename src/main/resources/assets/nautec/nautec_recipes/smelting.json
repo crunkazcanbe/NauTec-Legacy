@@ -1,0 +1,40 @@
+[
+ {
+  "input": {
+   "item": "nautec:cast_iron_compound"
+  },
+  "result": {
+   "item": "nautec:cast_iron_ingot"
+  },
+  "xp": 0.2
+ },
+ {
+  "input": {
+   "item": "nautec:anchor"
+  },
+  "result": {
+   "item": "nautec:cast_iron_ingot",
+   "count": 11
+  },
+  "xp": 0.2
+ },
+ {
+  "input": {
+   "item": "nautec:oil_barrel"
+  },
+  "result": {
+   "item": "nautec:cast_iron_ingot",
+   "count": 5
+  },
+  "xp": 0.2
+ },
+ {
+  "input": {
+   "item": "nautec:cast_iron_compound"
+  },
+  "result": {
+   "item": "nautec:cast_iron_ingot"
+  },
+  "xp": 0.2
+ }
+]

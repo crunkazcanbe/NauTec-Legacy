@@ -1,0 +1,19 @@
+{
+ "name": "Bacteria Grafting",
+ "icon": "nautec:grafting_tool",
+ "category": "nautec:aquatic_biology",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "nautec:grafting_tool",
+   "text": "Grafting is the initial way of obtaining primitive$(br)Bacteria. It is done by holding a Grafting Tool in your main$(br)hand and a Petri Dish in your off hand. Then right$(br)click on the specified block in the correct biome$(br)and obtain the bacteria. Note that there is a chance$(br)for getting bacteria when right clicking. Bacteria$(br)that can be grafted can be viewed in JEI.",
+   "title": "Bacteria Grafting"
+  },
+  {
+   "type": "text",
+   "text": "The obtained bacteria does not provide much$(br)information about its stats or the colony's size.$(br)For this you need to analyze the bacteria.",
+   "title": "Bacteria Overview"
+  }
+ ]
+}

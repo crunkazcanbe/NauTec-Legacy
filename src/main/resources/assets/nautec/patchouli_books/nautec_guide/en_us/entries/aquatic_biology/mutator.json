@@ -1,0 +1,19 @@
+{
+ "name": "Mutator",
+ "icon": "nautec:mutator",
+ "category": "nautec:aquatic_biology",
+ "sortnum": 4,
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "nautec:mutator",
+   "text": "The Mutator is a machine that requires AP$(br)to mutate Bacteria Colonies. Mutations allow$(br)you to modify the Colony's Stats or even$(br)the entire colony to obtain a different one.$(br)Mutation works by supplying the Mutator with$(br)a catalyst item and the bacteria that should$(br)be modified. It will output the bacteria with$(br)modified stats or even a modified colony.",
+   "title": "Mutator"
+  },
+  {
+   "type": "crafting",
+   "recipe": "nautec:mutator",
+   "text": "The success and effectiveness of the mutation$(br)depends on the Mutation resistance and size of$(br)the colony. Larger colonies with a high resistance$(br)are harder to mutate than smaller ones with a low$(br)resistance.$(br)Look at JEI for all recipes."
+  }
+ ]
+}

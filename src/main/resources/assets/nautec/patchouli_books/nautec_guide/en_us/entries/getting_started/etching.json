@@ -1,0 +1,12 @@
+{
+ "name": "Crate & Item Etching",
+ "icon": "nautec:rusty_crate",
+ "category": "nautec:getting_started",
+ "sortnum": 2,
+ "pages": [
+  {
+   "type": "text",
+   "text": "Etching is a mechanic that allows you to remove the rust from rusty objects.$(br2)The process is simple, by dropping a rusty crate or item into a pool of etching acid, the rust will slowly disappear, and a new shiny object will emerge.$(br2)You probably noticed that the crates are locked, and you can't open them. This is because the lock is messed up and needs a crowbar to be removed."
+  }
+ ]
+}

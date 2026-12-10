@@ -1,0 +1,12 @@
+{
+ "type": "nautec:augmentation",
+ "augmentItem": "nautec:drowned_lungs",
+ "desc": "Unlimited underwater breathing",
+ "ingredients": [
+  {
+   "item": "nautec:drowned_lungs",
+   "count": 1
+  }
+ ],
+ "resultAugment": "nautec:drowned_lung"
+}

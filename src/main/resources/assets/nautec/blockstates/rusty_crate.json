@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "open=false": {
+   "model": "nautec:rusty_crate"
+  },
+  "open=true": {
+   "model": "nautec:rusty_crate_open"
+  }
+ }
+}

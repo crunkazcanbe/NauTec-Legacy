@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "nautec:cast_iron_block"
+  }
+ ],
+ "result": {
+  "item": "nautec:cast_iron_ingot",
+  "count": 9
+ }
+}

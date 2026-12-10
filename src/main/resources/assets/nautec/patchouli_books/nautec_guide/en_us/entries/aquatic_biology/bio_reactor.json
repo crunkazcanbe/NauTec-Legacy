@@ -1,0 +1,19 @@
+{
+ "name": "Bio Reactor",
+ "icon": "nautec:bio_reactor",
+ "category": "nautec:aquatic_biology",
+ "sortnum": 6,
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "nautec:bio_reactor",
+   "text": "The Bio Reactor is a Multiblock Machine that$(br)requires AP to produce resources from bacteria.$(br)The Bio Reactor can handle up to 3 bacteria$(br)colonies at once. The power cost scales per$(br)colony. The amount of time it takes for a colony$(br)to produce its resource is dependent on the size$(br)and production rate of the colony. A high size and$(br)high production rate will lead to faster production$(br)times compared to a small size and low production rate.",
+   "title": "Bio Reactor"
+  },
+  {
+   "type": "text",
+   "title": "Multiblock",
+   "text": "All production recipes can be viewed in JEI.$(br2)Build it as shown in the overview, then right click the controller with an $(l)Aquarine Steel Wrench$() to form it."
+  }
+ ]
+}

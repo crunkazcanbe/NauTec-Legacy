@@ -1,0 +1,10 @@
+{
+ "type": "nautec:bacteria_mutation",
+ "catalyst": {
+  "item": "minecraft:dye",
+  "data": 4
+ },
+ "chance": 5.0,
+ "input_bacteria": "nautec:metallophiles",
+ "result_bacteria": "nautec:azuritophiles"
+}

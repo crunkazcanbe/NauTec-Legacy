@@ -1,0 +1,30 @@
+{
+ "variants": {
+  "facing=down": {
+   "model": "nautec:long_distance_laser",
+   "x": 180
+  },
+  "facing=up": {
+   "model": "nautec:long_distance_laser"
+  },
+  "facing=north": {
+   "model": "nautec:long_distance_laser",
+   "x": 90
+  },
+  "facing=south": {
+   "model": "nautec:long_distance_laser",
+   "x": 90,
+   "y": 180
+  },
+  "facing=west": {
+   "model": "nautec:long_distance_laser",
+   "x": 90,
+   "y": 270
+  },
+  "facing=east": {
+   "model": "nautec:long_distance_laser",
+   "x": 90,
+   "y": 90
+  }
+ }
+}

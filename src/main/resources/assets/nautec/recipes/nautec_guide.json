@@ -1,0 +1,14 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:book"
+  },
+  {
+   "item": "nautec:cast_iron_nugget"
+  }
+ ],
+ "result": {
+  "item": "nautec:nautec_guide"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "nautec:brown_polymer_block"
+  }
+ ],
+ "result": {
+  "item": "nautec:brown_polymer",
+  "count": 4
+ }
+}

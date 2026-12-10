@@ -1,0 +1,17 @@
+{
+ "name": "Player Augmentation",
+ "icon": "nautec:claw_robot_arm",
+ "category": "nautec:laser_augmentation",
+ "sortnum": 5,
+ "pages": [
+  {
+   "type": "text",
+   "text": "To start the augmentation process, make sure each$(br)Augmentation Station Extension has an augment item$(br)and a Robot Arm as well as being supplied with enough$(br)Power.$(br2)Next, step onto the middle of the Augmentation Station$(br)where a screen should open, in which you can configure$(br)the augment and start its application."
+  },
+  {
+   "type": "text",
+   "text": "To view your active augments, there is a screen that can be opened$(br)using a keybind (typically 'B')",
+   "title": "Active Augments"
+  }
+ ]
+}

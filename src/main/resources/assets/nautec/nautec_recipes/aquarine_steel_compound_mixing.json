@@ -1,0 +1,24 @@
+{
+ "type": "nautec:mixing",
+ "duration": 100,
+ "fluid_ingredient": {
+  "amount": 1000,
+  "id": "nautec:saltwater"
+ },
+ "fluid_result": {},
+ "ingredients": [
+  {
+   "type": "forge:ore_dict",
+   "ore": "oreIron",
+   "count": 2
+  },
+  {
+   "item": "minecraft:prismarine_crystals",
+   "count": 1
+  }
+ ],
+ "result": {
+  "item": "nautec:aquarine_steel_compound",
+  "count": 5
+ }
+}

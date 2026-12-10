@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " R",
+  "I "
+ ],
+ "key": {
+  "I": {
+   "type": "forge:ore_dict",
+   "ore": "ingotIron"
+  },
+  "R": {
+   "item": "nautec:cast_iron_rod"
+  }
+ },
+ "result": {
+  "item": "nautec:grafting_tool"
+ }
+}

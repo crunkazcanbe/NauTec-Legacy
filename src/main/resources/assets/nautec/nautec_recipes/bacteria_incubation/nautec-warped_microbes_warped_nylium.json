@@ -1,0 +1,18 @@
+{
+ "type": "nautec:bacteria_incubation",
+ "bacteria": "nautec:warped_microbes",
+ "consume_chance": 0.07,
+ "growth": {
+  "max": 30,
+  "min": 10
+ },
+ "nutrient": {
+  "type": "nautec:alt",
+  "any": [
+   "futuremc:warped_nylium"
+  ],
+  "fallback": [
+   "minecraft:netherrack"
+  ]
+ }
+}

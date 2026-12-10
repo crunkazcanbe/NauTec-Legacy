@@ -1,0 +1,31 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ARA",
+  "RHR",
+  "ARA"
+ ],
+ "key": {
+  "A": {
+   "item": "nautec:aquarine_steel_ingot"
+  },
+  "H": {
+   "type": "nautec:alt",
+   "any": [
+    "oe:heart_of_the_sea",
+    "updateaquaticbackport:heart_of_the_sea",
+    "futuremc:heart_of_the_sea"
+   ],
+   "fallback": [
+    "nautec:prismarine_crystal_shard"
+   ]
+  },
+  "R": {
+   "item": "nautec:prismarine_laser_relay"
+  }
+ },
+ "result": {
+  "item": "nautec:laser_junction",
+  "count": 2
+ }
+}

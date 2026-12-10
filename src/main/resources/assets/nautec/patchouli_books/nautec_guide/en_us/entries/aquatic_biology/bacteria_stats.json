@@ -1,0 +1,12 @@
+{
+ "name": "Bacteria Stats",
+ "icon": "nautec:petri_dish",
+ "category": "nautec:aquatic_biology",
+ "sortnum": 3,
+ "pages": [
+  {
+   "type": "text",
+   "text": "After you have analyzed your bacteria, you will notice$(br)that pressing shift while hovering over the item will$(br)display information about the bacteria's stats. Stats$(br)can vary between bacteria, but most of the time there$(br)are the following stats:$(br)- Growth Rate, The speed of growth in the incubator$(br)- Mutation Resistance, The Resistance against Mutation in the Mutator$(br)- Production Rate, The Production Rate of Resources in the Bio Reactor$(br)- Lifespan, The Time it takes for a colony to shrink when producing resources"
+  }
+ ]
+}

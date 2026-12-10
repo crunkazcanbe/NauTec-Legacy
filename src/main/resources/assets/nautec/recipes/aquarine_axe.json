@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "AG ",
+  "AR ",
+  " R "
+ ],
+ "key": {
+  "A": {
+   "item": "nautec:aquarine_steel_ingot"
+  },
+  "G": {
+   "item": "nautec:gear"
+  },
+  "R": {
+   "item": "nautec:cast_iron_rod"
+  }
+ },
+ "result": {
+  "item": "nautec:aquarine_steel_axe"
+ }
+}

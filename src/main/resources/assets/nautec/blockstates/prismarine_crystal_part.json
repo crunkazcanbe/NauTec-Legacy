@@ -1,0 +1,22 @@
+{
+ "variants": {
+  "index=0": {
+   "model": "nautec:crystal_particle"
+  },
+  "index=1": {
+   "model": "nautec:crystal_particle"
+  },
+  "index=2": {
+   "model": "nautec:crystal_particle"
+  },
+  "index=3": {
+   "model": "nautec:crystal_particle"
+  },
+  "index=4": {
+   "model": "nautec:crystal_particle"
+  },
+  "index=5": {
+   "model": "nautec:crystal_particle"
+  }
+ }
+}

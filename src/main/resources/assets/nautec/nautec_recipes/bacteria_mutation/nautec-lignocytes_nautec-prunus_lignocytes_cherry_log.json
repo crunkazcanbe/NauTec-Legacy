@@ -1,0 +1,15 @@
+{
+ "type": "nautec:bacteria_mutation",
+ "catalyst": {
+  "type": "nautec:alt",
+  "any": [
+   "futuremc:cherry_log"
+  ],
+  "fallback": [
+   "minecraft:log:0"
+  ]
+ },
+ "chance": 5.0,
+ "input_bacteria": "nautec:lignocytes",
+ "result_bacteria": "nautec:prunus_lignocytes"
+}

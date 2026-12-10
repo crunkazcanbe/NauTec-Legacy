@@ -1,0 +1,17 @@
+{
+ "name": "Structures",
+ "icon": "nautec:prismarine_crystal",
+ "category": "nautec:getting_started",
+ "sortnum": 1,
+ "pages": [
+  {
+   "type": "text",
+   "text": "The first step to unlocking Aquatic Power is to locate an ocean and to search for a small and unlikely structure.$(br2)The structure is mainly built out of dark prismarine with a mysterious device in the middle of the \"arch\"$(br)However, this structure should not be your main point of interest as below it, in a small radius, there often$(br)is a geode like cave, containing a mighty crystal."
+  },
+  {
+   "type": "text",
+   "text": "Around the crystal there is also a variety of loot. The crystal itself is surrounded with scaffolding which might be useful$(br)later on...$(br2)Edit: Do NOT break the crystal (yet) as it seems to shatter completely, without leaving anything behind.",
+   "title": "Deep Sea Structures"
+  }
+ ]
+}

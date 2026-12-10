@@ -1,0 +1,12 @@
+{
+ "name": "Introduction to Laser Augmentation",
+ "icon": "nautec:eldritch_heart",
+ "category": "nautec:laser_augmentation",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "text",
+   "text": "Now that you have made such huge progress in your studies,$(br)you are able to explore the most dangerous parts of science.$(br)Body Augmentation. Since this is such an$(br)advanced topic I have dedicated this entire chapter to it.$(br2)Read it carefully and with patience."
+  }
+ ]
+}

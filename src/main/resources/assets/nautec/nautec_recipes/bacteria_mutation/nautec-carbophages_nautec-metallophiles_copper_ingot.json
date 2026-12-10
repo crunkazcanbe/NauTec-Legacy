@@ -1,0 +1,15 @@
+{
+ "type": "nautec:bacteria_mutation",
+ "catalyst": {
+  "type": "nautec:alt",
+  "any": [
+   "ore:ingotCopper"
+  ],
+  "fallback": [
+   "nautec:cast_iron_ingot"
+  ]
+ },
+ "chance": 5.0,
+ "input_bacteria": "nautec:carbophages",
+ "result_bacteria": "nautec:metallophiles"
+}

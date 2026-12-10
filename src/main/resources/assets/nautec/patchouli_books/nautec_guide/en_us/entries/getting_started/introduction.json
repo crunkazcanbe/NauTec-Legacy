@@ -1,0 +1,12 @@
+{
+ "name": "Introduction",
+ "icon": "nautec:prismarine_sand",
+ "category": "nautec:getting_started",
+ "sortnum": 0,
+ "pages": [
+  {
+   "type": "text",
+   "text": "Welcome to NauTec, the underwater$(br)tech-magic mod. It offers a quite unique$(br)progression with options for automation,$(br)player augmentation and complex contraptions.$(br2)Starting NauTec is quite straight-forward.$(br)You can start by exploring beaches, gather$(br)prismarine and build an aquatic catalyst.$(br)The next pages will teach you how to do this$(br)in greater detail."
+  }
+ ]
+}

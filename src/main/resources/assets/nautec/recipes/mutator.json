@@ -1,0 +1,30 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "DCD",
+  "PBP",
+  "DCD"
+ ],
+ "key": {
+  "B": {
+   "type": "minecraft:item_nbt",
+   "item": "forge:bucketfilled",
+   "nbt": {
+    "FluidName": "eas",
+    "Amount": 1000
+   }
+  },
+  "C": {
+   "item": "nautec:bacterial_containment_shield"
+  },
+  "D": {
+   "item": "nautec:dark_prismarine_pillar"
+  },
+  "P": {
+   "item": "nautec:petri_dish"
+  }
+ },
+ "result": {
+  "item": "nautec:mutator"
+ }
+}

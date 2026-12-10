@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ACA",
+  "PEP",
+  "AAA"
+ ],
+ "key": {
+  "A": {
+   "item": "nautec:aquarine_steel_ingot"
+  },
+  "C": {
+   "item": "nautec:prismarine_crystal_shard"
+  },
+  "E": {
+   "item": "nautec:eldritch_heart"
+  },
+  "P": {
+   "item": "nautec:polished_prismarine"
+  }
+ },
+ "result": {
+  "item": "nautec:augmentation_station"
+ }
+}

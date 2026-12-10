@@ -1,0 +1,24 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "SRS",
+  "ACA"
+ ],
+ "key": {
+  "A": {
+   "item": "nautec:aquarine_steel_ingot"
+  },
+  "C": {
+   "item": "nautec:laser_channeling_coil"
+  },
+  "R": {
+   "item": "minecraft:redstone"
+  },
+  "S": {
+   "item": "nautec:prismarine_crystal_shard"
+  }
+ },
+ "result": {
+  "item": "nautec:prismatic_battery"
+ }
+}

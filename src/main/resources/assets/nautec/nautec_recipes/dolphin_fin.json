@@ -1,0 +1,12 @@
+{
+ "type": "nautec:augmentation",
+ "augmentItem": "nautec:dolphin_fin",
+ "desc": "Greatly improved swimming speed",
+ "ingredients": [
+  {
+   "item": "nautec:dolphin_fin",
+   "count": 1
+  }
+ ],
+ "resultAugment": "nautec:dolphin_fin"
+}

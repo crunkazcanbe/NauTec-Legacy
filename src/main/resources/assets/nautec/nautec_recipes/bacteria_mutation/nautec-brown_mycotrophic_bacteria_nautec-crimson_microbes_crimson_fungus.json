@@ -1,0 +1,15 @@
+{
+ "type": "nautec:bacteria_mutation",
+ "catalyst": {
+  "type": "nautec:alt",
+  "any": [
+   "futuremc:crimson_fungus"
+  ],
+  "fallback": [
+   "minecraft:red_mushroom"
+  ]
+ },
+ "chance": 3.0,
+ "input_bacteria": "nautec:brown_mycotrophic_bacteria",
+ "result_bacteria": "nautec:crimson_microbes"
+}

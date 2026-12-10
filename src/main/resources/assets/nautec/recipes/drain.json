@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "CVC",
+  "AGA",
+  "CCC"
+ ],
+ "key": {
+  "A": {
+   "item": "nautec:aquarine_steel_ingot"
+  },
+  "C": {
+   "item": "nautec:cast_iron_ingot"
+  },
+  "G": {
+   "item": "nautec:gear"
+  },
+  "V": {
+   "item": "nautec:valve"
+  }
+ },
+ "result": {
+  "item": "nautec:deep_sea_drain"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "name": "Prismatic Battery",
+ "icon": "nautec:prismatic_battery",
+ "category": "nautec:laser_chemistry",
+ "sortnum": 7,
+ "pages": [
+  {
+   "type": "text",
+   "text": "The Prismatic Battery is a powerful energy storage device that can store up to 10,000 AP$(br2)It is mainly used to charge tools and armor in your inventory.$(br2)Shift-right-clicking with the battery in your hand will enable it.$(br2)When enabled, the battery will charge any item in your inventory that can be charged.$(br2)(Note: It has to be in it's curios slot to function)"
+  },
+  {
+   "type": "crafting",
+   "recipe": "nautec:prismatic_battery"
+  }
+ ]
+}

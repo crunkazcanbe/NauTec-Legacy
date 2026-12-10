@@ -1,0 +1,25 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "C C",
+  "BCB",
+  "BBB"
+ ],
+ "key": {
+  "B": {
+   "item": "nautec:brown_polymer"
+  },
+  "C": {
+   "type": "nautec:alt",
+   "any": [
+    "ore:ingotCopper"
+   ],
+   "fallback": [
+    "nautec:cast_iron_ingot"
+   ]
+  }
+ },
+ "result": {
+  "item": "nautec:diving_chestplate"
+ }
+}

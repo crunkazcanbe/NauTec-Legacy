@@ -1,0 +1,8 @@
+item.nautec.nautec_guide.name=Nautec's Guide
+tile.nautec.bio_reactor_part.name=Bio Reactor
+tile.nautec.bacterial_analyzer_top.name=Bacterial Analyzer
+tile.nautec.deep_sea_drain_part.name=Deep Sea Drain
+tile.nautec.creative_energy_source.name=Creative Energy Source
+tile.nautec.energy_converter.name=Energy Converter
+key.categories.nautec=NauTec Legacy
+itemGroup.nautec=NauTec

@@ -1,0 +1,28 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "DGD",
+  "PWP",
+  "PAP"
+ ],
+ "key": {
+  "A": {
+   "item": "nautec:aquarine_steel_ingot"
+  },
+  "D": {
+   "item": "nautec:polished_prismarine"
+  },
+  "G": {
+   "item": "nautec:gear"
+  },
+  "P": {
+   "item": "nautec:polished_prismarine"
+  },
+  "W": {
+   "item": "nautec:whisk"
+  }
+ },
+ "result": {
+  "item": "nautec:mixer"
+ }
+}

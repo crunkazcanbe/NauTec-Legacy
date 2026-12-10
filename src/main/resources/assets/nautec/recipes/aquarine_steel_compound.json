@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "type": "forge:ore_dict",
+   "ore": "oreIron"
+  },
+  {
+   "item": "minecraft:prismarine_crystals"
+  }
+ ],
+ "result": {
+  "item": "nautec:aquarine_steel_compound",
+  "count": 2
+ }
+}

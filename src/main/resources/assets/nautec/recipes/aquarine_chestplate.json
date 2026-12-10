@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "I I",
+  "ICI",
+  "IVI"
+ ],
+ "key": {
+  "C": {
+   "item": "nautec:prismarine_crystal_shard"
+  },
+  "I": {
+   "item": "nautec:aquarine_steel_ingot"
+  },
+  "V": {
+   "item": "nautec:valve"
+  }
+ },
+ "result": {
+  "item": "nautec:aquarine_steel_chestplate"
+ }
+}

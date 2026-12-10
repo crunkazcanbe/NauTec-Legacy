@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "type": "forge:ore_dict",
+   "ore": "oreIron"
+  },
+  {
+   "item": "minecraft:coal",
+   "data": 32767
+  },
+  {
+   "item": "minecraft:coal",
+   "data": 32767
+  }
+ ],
+ "result": {
+  "item": "nautec:cast_iron_compound",
+  "count": 2
+ }
+}

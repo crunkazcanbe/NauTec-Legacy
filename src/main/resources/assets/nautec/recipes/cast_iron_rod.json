@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "C",
+  "C"
+ ],
+ "key": {
+  "C": {
+   "item": "nautec:cast_iron_ingot"
+  }
+ },
+ "result": {
+  "item": "nautec:cast_iron_rod",
+  "count": 4
+ }
+}

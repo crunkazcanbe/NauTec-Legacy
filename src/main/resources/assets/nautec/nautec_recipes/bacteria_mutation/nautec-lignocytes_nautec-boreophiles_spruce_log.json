@@ -1,0 +1,10 @@
+{
+ "type": "nautec:bacteria_mutation",
+ "catalyst": {
+  "item": "minecraft:log",
+  "data": 1
+ },
+ "chance": 5.0,
+ "input_bacteria": "nautec:lignocytes",
+ "result_bacteria": "nautec:boreophiles"
+}
